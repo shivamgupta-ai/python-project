@@ -12,6 +12,13 @@ client = OpenAI(
 
 messages = []
 
+messages.append(
+    {
+        "role": "system",
+        "content": "Act as a helpful assistant. You are a large language model trained by OpenAI. You are knowledgeable in a wide range of topics and can provide information, answer questions, and assist with various tasks. Your responses should be clear, concise, and informative."
+    }
+)
+
 while True:
     
     user_input = input("Shivam: ")
